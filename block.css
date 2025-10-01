@@ -1,0 +1,122 @@
+.block {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.block-one {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgb(255, 80, 80);
+}
+.block-two {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgb(160, 160, 160);
+}
+.block-three {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgb(200, 200, 200);
+}
+.block-four {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgb(160, 160, 160);
+}
+.block-five {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgb(200, 200, 200);
+}
+.block-six {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgb(160, 160, 160);
+}
+.block-seven {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background-color: rgb(200, 200, 200);
+}
+.horizontal-5 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  height: 120px;
+  width: 250px;
+  justify-content: center;
+  margin-right: 40px;
+}
+.appointment-hour {
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  line-height: 1px;
+}
+.clock {
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  line-height: 1px;
+}
+.horizontal-6 {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  height: 120px;
+  width: 100%;
+  justify-content: space-between;
+}
+.horizontal-element-one {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.patient-recall {
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  line-height: 1px;
+}
+.patient-name {
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  line-height: 1px;
+}
+.horizontal-element-two {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.estimated-examination-hour {
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  line-height: 1px;
+}
+.horizontal-element-three {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-right: 50px;
+}
+.examination-hour {
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  line-height: 1px;
+}
